@@ -1,0 +1,9 @@
+{
+ "note": "PRs whose answer the handbook gives away. They are labelled like the others; the statistics page leaves them out of the agreement figures.",
+ "keys": [
+  "anomalyco__opencode__52131",
+  "anomalyco__opencode__24898",
+  "openai__codex__53932",
+  "aaif-goose__goose__12853"
+ ]
+}
