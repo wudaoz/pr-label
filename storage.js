@@ -60,6 +60,12 @@
     }
 
     async function call(method, url, body) {
+      // A browser refuses to send a header with such characters, and the refusal looks like a dead network.
+      if (/[^\x21-\x7e]/.test(String(token))) {
+        var bad = new Error("the access code holds a character that cannot be sent");
+        bad.badCode = true;
+        throw bad;
+      }
       var opts = {
         method: method,
         headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" },

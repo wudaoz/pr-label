@@ -29,6 +29,15 @@
   function isUnconfigured(cfg) {
     return cfg.mode !== "local" && !(cfg.owner && cfg.repo);
   }
+  var BAD_CODE_TEXT = "访问码里有不该出现的字符（空格、中文或全角符号）。它应该是一整串英文字母、数字和下划线，请清空后重新粘贴。";
+  // no answer at all from the place where results are stored
+  function noAnswerText(cfg) {
+    if (cfg && cfg.mode === "local") {
+      return "连不上服务器，请检查网络后再试。";
+    }
+    return "连不上存放结果的服务器（api.github.com）。请检查网络；有些网络要开代理才能访问这个地址。";
+  }
+
   var UNCONFIGURED_TEXT =
     "这个页面不知道结果该存到哪个仓库：config.js 里的 owner 或 repo 是空的。" +
     "owner 留空只在页面地址是“账号.github.io/…”时才行，那时用的就是地址里的账号。";
@@ -510,6 +519,8 @@
     dashLoginHtml: dashLoginHtml,
     dashFrameHtml: dashFrameHtml,
     dashNoticesHtml: dashNoticesHtml,
+    BAD_CODE_TEXT: BAD_CODE_TEXT,
+    noAnswerText: noAnswerText,
     dashboardHtml: dashboardHtml,
     selftestHtml: selftestHtml,
     selftestStepsHtml: selftestStepsHtml,

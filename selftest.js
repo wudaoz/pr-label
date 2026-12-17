@@ -54,8 +54,11 @@
       return e.message;
     }
     var said = e && e.status ? "（服务器返回 " + e.status + "：" + String(e.message || "") + "）" : "";
+    if (e && e.badCode) {
+      return views.BAD_CODE_TEXT;
+    }
     if (e && e.network) {
-      return "连不上存放结果的服务器。检查网络；也可能是这个地址在你的网络里被拦了。";
+      return views.noAnswerText(cfg);
     }
     if (!e || !e.status) {
       return "程序出错：" + ((e && e.message) || e);

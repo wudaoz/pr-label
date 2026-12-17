@@ -103,7 +103,10 @@
     if (status) {
       return "服务器返回 " + status + "。";
     }
-    return e && e.network ? "连不上服务器。" : "程序出错：" + ((e && e.message) || e);
+    if (e && e.badCode) {
+      return views.BAD_CODE_TEXT;
+    }
+    return e && e.network ? views.noAnswerText(cfg) : "程序出错：" + ((e && e.message) || e);
   }
 
   async function loadResults(d, checkFirst) {

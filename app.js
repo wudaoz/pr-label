@@ -861,7 +861,10 @@
     if (status) {
       return "登录失败（服务器返回 " + status + "）。";
     }
-    return e && e.network ? "连不上服务器，请检查网络后再试。" : "程序出错：" + ((e && e.message) || e);
+    if (e && e.badCode) {
+      return views.BAD_CODE_TEXT;
+    }
+    return e && e.network ? views.noAnswerText(cfg) : "程序出错：" + ((e && e.message) || e);
   }
 
   // the id as the organiser spelled it, or an error text
