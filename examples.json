@@ -1,9 +1,15 @@
 {
- "note": "PRs whose answer the handbook gives away. They are labelled like the others; the statistics page leaves them out of the agreement figures.",
+ "note": "PRs whose answer the handbook gives away. They were left out when the PRs to label were drawn; should one ever be on the site, the statistics page leaves it out of the agreement figures.",
  "keys": [
   "anomalyco__opencode__52131",
   "anomalyco__opencode__24898",
   "openai__codex__53932",
-  "aaif-goose__goose__12853"
+  "aaif-goose__goose__12853",
+  "anomalyco__opencode__20581",
+  "anomalyco__opencode__44311",
+  "anomalyco__opencode__49460",
+  "cline__cline__13015",
+  "OpenHands__software-agent-sdk__2395",
+  "openai__codex__63320"
  ]
 }

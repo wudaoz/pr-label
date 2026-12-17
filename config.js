@@ -13,7 +13,7 @@ window.LABEL_CONFIG = {
   resultsDir: "results",
   round: "round1",
   shardSize: 50,
-  annotators: ["A1", "A2", "A3", "A4", "A5", "test"],   // the ids that may log in; an empty list accepts any id
+  annotators: ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "test"],   // the ids that may log in; an empty list accepts any id
   trialAnnotators: ["test"]   // ids for trying the site out: their labels are left out of the statistics and the exports
 };
 (function (cfg) {
